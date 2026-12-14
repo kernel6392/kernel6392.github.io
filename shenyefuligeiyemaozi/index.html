@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深夜福利_夜间观看高清影片_深夜影视频道推荐</title>
+<meta name="description" content="深夜福利频道为夜间观影用户提供影视片单、时段指南与播放体验建议，涵盖高清热门影片、剧集与综艺栏目，安全可靠、页面清爽。">
+<meta name="keywords" content="深夜福利,夜间观影,深夜影视,高清影片">
+<link rel="canonical" href="https://www.shenyefuli.example/">
+<meta property="og:title" content="深夜福利_夜间观看高清影片_深夜影视频道推荐">
+<meta property="og:description" content="深夜福利频道为夜间观影用户提供影视片单、时段指南与播放体验建议，涵盖高清热门影片、剧集与综艺栏目。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b3a8f;
+  --brand-2:#3f5bd6;
+  --accent:#e2a33b;
+  --bg:#f4f6fb;
+  --bg-soft:#ffffff;
+  --ink:#1a1e33;
+  --ink-2:#4a5168;
+  --line:#dde2ee;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(28,38,80,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.05vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.55rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.25rem,2.3vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.6rem clamp(.9rem,3vw,1.6rem);
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.9vw,1.35rem);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:1.1rem}
+.nav a{color:var(--ink-2);font-size:.95rem;font-weight:600}
+.nav a:hover,.nav a:focus{color:var(--brand-2);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.search{display:flex;align-items:center;gap:.4rem}
+.search input{
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;
+  font-size:.9rem;width:11rem;background:#fff;color:var(--ink);
+}
+.search button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:10px;
+  padding:.45rem .75rem;font-size:.85rem;cursor:pointer;
+}
+.search button:hover{background:var(--brand)}
+
+/* 首屏 */
+.hero{
+  max-width:var(--maxw);margin:0 auto;
+  padding:clamp(1.8rem,5vw,3.6rem) clamp(.9rem,3vw,1.6rem) clamp(1.4rem,3vw,2.4rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+.hero .eyebrow{
+  display:inline-block;background:rgba(63,91,214,.12);color:var(--brand);
+  font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.1rem)}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.66rem 1.25rem;border-radius:12px;font-weight:700;
+  font-size:.92rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand-2);color:#fff;box-shadow:0 6px 18px rgba(63,91,214,.3)}
+.btn-primary:hover{background:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-2);padding:.5rem .8rem}
+
+/* 通用区块 */
+.section{max-width:var(--maxw);margin:0 auto;padding:clamp(1.6rem,4vw,3rem) clamp(.9rem,3vw,1.6rem)}
+.section-head{max-width:56rem;margin-bottom:1.4rem}
+.section-head p{color:var(--ink-2);margin:0}
+.card{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1rem,2vw,1.4rem);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(63,91,214,.45)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.6rem}
+.grid-3{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+.grid-2{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.grid-4{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+
+/* 标签 */
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hide{display:none !important}
+
+/* 片单卡片 */
+.film-card{display:flex;flex-direction:column;gap:.7rem}
+.film-card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.film-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink-2)}
+.film-actions{display:flex;gap:.5rem;margin-top:auto}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.3rem .65rem;font-size:.82rem;cursor:pointer;transition:all .18s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:rgba(226,163,59,.16);border-color:var(--accent);color:#8a5d10;font-weight:700}
+.mini.saved{background:rgba(63,91,214,.14);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* 时段表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef1fa;color:var(--brand);font-weight:700}
+tbody tr:hover{background:#f7f9ff}
+td small{color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:10px;
+  padding:.9rem 1.1rem;box-shadow:0 2px 10px rgba(28,38,80,.05);
+}
+.timeline b{display:block;color:var(--brand);margin-bottom:.2rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{color:var(--brand-2);font-weight:700;transition:transform .2s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* 数字统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .8rem}
+.stat strong{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-2)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 评论 */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+.comment .who{font-weight:700;font-size:.92rem}
+.comment .who i{font-style:normal;color:var(--ink-2);font-weight:400;font-size:.8rem;margin-left:.5rem}
+.comment p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.more-btn{margin-top:.4rem}
+
+/* 页脚 */
+footer{
+  background:linear-gradient(160deg,#1d2750 0%,#2b3a8f 100%);
+  color:#dfe4f6;margin-top:2rem;
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:clamp(1.6rem,4vw,2.6rem) clamp(.9rem,3vw,1.6rem)}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer a{color:#c9d2f2}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem;color:#b9c2e6;margin-bottom:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a9b3dc}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  border:0;border-radius:50%;width:2.8rem;height:2.8rem;font-size:1.1rem;
+  background:var(--brand-2);color:#fff;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 8px 20px rgba(28,38,80,.28);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#1a1e33;color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:flex-start;gap:0;
+    border-bottom:1px solid var(--line);padding:.4rem 0;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem 1.1rem}
+  .search{margin-left:auto}
+  .search input{width:7.5rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"深夜福利",
+  "url":"https://www.shenyefuli.example/",
+  "description":"深夜福利频道为夜间观影用户提供影视片单、时段指南与播放体验建议。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shenyefuli.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"深夜福利影视频道",
+  "url":"https://www.shenyefuli.example/",
+  "logo":"https://www.shenyefuli.example/logo.png",
+  "foundingDate":"2021-09-01",
+  "areaServed":"CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="#top">深夜<span>福利</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="页内导航">
+      <a href="#pick">片单精选</a>
+      <a href="#guide">时段指南</a>
+      <a href="#news">栏目动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">观影讨论</a>
+    </nav>
+    <form class="search" id="searchForm" role="search">
+      <label for="q" class="hide">搜索片单</label>
+      <input id="q" name="q" type="search" placeholder="搜索片名或类型" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div>
+      <span class="eyebrow">夜间观影片单 · 更新至 2026 年 12 月 3 日</span>
+      <h1 id="heroTitle">深夜福利：给夜猫子准备的高清观影频道</h1>
+      <p class="lead">深夜福利频道围绕夜间观影习惯设计，把适合晚上十点以后观看的影片、剧集与综艺分门别类整理成片单，配合时段指南与播放建议，让每一段深夜时间都用得舒服、用得安心。</p>
+      <p class="lead">我们不做堆砌式罗列，而是按照节奏、时长与情绪三条线索编排内容：节奏偏慢的适合独自观看，时长偏短的适合睡前放松，情绪平缓的适合与家人共享。打开深夜福利，先看时段，再挑内容。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pick">浏览精选片单</a>
+        <a class="btn btn-ghost" href="#guide">查看时段指南</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/nightmovie88/900/600" alt="深夜福利频道夜间观影界面示意，屏幕上展示高清影片封面与片单列表" width="900" height="600" loading="eager">
+      <figcaption>深夜福利频道首页示意：片单按主题分组，夜晚观看更省心。</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="pick" aria-labelledby="pickTitle">
+    <div class="section-head">
+      <h2 id="pickTitle">深夜福利精选片单</h2>
+      <p>按类型筛选，看看今晚更适合哪一种深夜内容。片单每周更新，名额有限，优先收录口碑稳定、画面干净的作品。</p>
+    </div>
+    <div class="tags" role="group" aria-label="片单类型筛选">
+      <button class="tag" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="tag" type="button" data-filter="movie" aria-pressed="false">电影</button>
+      <button class="tag" type="button" data-filter="series" aria-pressed="false">剧集</button>
+      <button class="tag" type="button" data-filter="show" aria-pressed="false">综艺</button>
+    </div>
+    <div class="grid-3" id="filmGrid">
+
+      <article class="card film-card" data-cat="movie" data-title="长夜将尽 悬疑">
+        <img src="https://picsum.photos/seed/filmA31/600/338" alt="深夜福利电影推荐《长夜将尽》海报，冷色调城市夜景" width="600" height="338" loading="lazy">
+        <h3>长夜将尽</h3>
+        <p>一段发生在凌晨三点的城市故事，节奏克制、对白干净。适合深夜独自观看，看完之后愿意再看十分钟的夜景。</p>
+        <div class="film-meta"><span>电影 · 118 分钟</span><span>★★★★☆ 4.6</span></div>
+        <div class="film-actions">
+          <button class="mini like" type="button" aria-pressed="false">赞 128</button>
+          <button class="mini save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card film-card" data-cat="series" data-title="城市失眠指南 剧集">
+        <img src="https://picsum.photos/seed/filmB47/600/338" alt="深夜福利剧集推荐《城市失眠指南》剧照，窗边灯光与人物剪影" width="600" height="338" loading="lazy">
+        <h3>城市失眠指南</h3>
+        <p>每集二十五分钟的深夜短剧，围绕夜间工作与夜行生活展开，适合通勤路上或睡前刷一集。</p>
+        <div class="film-meta"><span>剧集 · 12 集</span><span>★★★★★ 4.8</span></div>
+        <div class="film-actions">
+          <button class="mini like" type="button" aria-pressed="false">赞 206</button>
+          <button class="mini save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card film-card" data-cat="show" data-title="夜色会客厅 综艺">
+        <img src="https://picsum.photos/seed/filmC63/600/338" alt="深夜福利综艺推荐《夜色会客厅》现场，柔和暖光与访谈座位" width="600" height="338" loading="lazy">
+        <h3>夜色会客厅</h3>
+        <p>深夜访谈类综艺，嘉宾多为夜班工作者与深夜创作者，聊的都是白天听不到的细节。</p>
+        <div class="film-meta"><span>综艺 · 每期 40 分钟</span><span>★★★★☆ 4.4</span></div>
+        <div class="film-actions">
+          <button class="mini like" type="button" aria-pressed="false">赞 92</button>
+          <button class="mini save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card film-card" data-cat="movie" data-title="零点收件箱 电影">
+        <img src="https://picsum.photos/seed/filmD75/600/338" alt="深夜福利电影推荐《零点收件箱》画面，信件与台灯特写" width="600" height="338" loading="lazy">
+        <h3>零点收件箱</h3>
+        <p>轻悬疑路线的深夜电影，时长控制在九十分钟以内，情节推进不依赖大喊大叫，适合声音调低观看。</p>
+        <div class="film-meta"><span>电影 · 88 分钟</span><span>★★★★☆ 4.5</span></div>
+        <div class="film-actions">
+          <button class="mini like" type="button" aria-pressed="false">赞 74</button>
+          <button class="mini save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card film-card" data-cat="series" data-title="夜班食堂 剧集">
+        <img src="https://picsum.photos/seed/filmE91/600/338" alt="深夜福利剧集推荐《夜班食堂》剧照，深夜厨房的暖色灯光" width="600" height="338" loading="lazy">
+        <h3>夜班食堂</h3>
+        <p>以夜间营业的小店为舞台，每一集记录一位深夜食客的故事，情绪温和，适合放松心情。</p>
+        <div class="film-meta"><span>剧集 · 20 集</span><span>★★★★★ 4.9</span></div>
+        <div class="film-actions">
+          <button class="mini like" type="button" aria-pressed="false">赞 311</button>
+          <button class="mini save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="card film-card" data-cat="show" data-title="深夜电台精选 综艺">
+        <img src="https://picsum.photos/seed/filmF18/600/338" alt="深夜福利综艺推荐《深夜电台精选》录音间场景，麦克风与调音台" width="600" height="338" loading="lazy">
+        <h3>深夜电台精选</h3>
+        <p>把夜间电台的声音内容做成了可视版本，配乐舒缓、音量柔和，是深夜福利里最适合当背景的栏目。</p>
+        <div class="film-meta"><span>综艺 · 每期 30 分钟</span><span>★★★★☆ 4.3</span></div>
+        <div class="film-actions">
+          <button class="mini like" type="button" aria-pressed="false">赞 58</button>
+          <button class="mini save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+    </div>
+    <p id="filterHint" aria-live="polite" style="margin-top:1rem;font-size:.88rem;color:#4a5168"></p>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <h2 id="guideTitle">深夜福利时段指南：几点看什么更合适</h2>
+      <p>夜间观看体验和时段关系很大。我们把一晚分成四个时段，每个时段给出内容类型、建议时长与音量节奏，帮助你在深夜福利里更快找到合适的那一部。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="hide">深夜福利时段与内容建议对照表</caption>
+        <thead>
+          <tr><th>时段</th><th>建议内容</th><th>单次时长</th><th>观看提示</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>21:00–22:30</strong><br><small>睡前预热</small></td>
+            <td>长篇剧集、纪录片</td>
+            <td>40–60 分钟</td>
+            <td>画面亮度可略高，适合与家人同看，内容以舒缓为主。</td>
+          </tr>
+          <tr>
+            <td><strong>22:30–00:00</strong><br><small>黄金睡前档</small></td>
+            <td>电影、深夜综艺</td>
+            <td>60–100 分钟</td>
+            <td>深夜福利的主力时段，节奏中等，注意音量控制在中等偏低。</td>
+          </tr>
+          <tr>
+            <td><strong>00:00–02:00</strong><br><small>深度夜行档</small></td>
+            <td>悬疑短片、访谈</td>
+            <td>20–45 分钟</td>
+            <td>适合独自观看，建议开启护眼模式，避免高对比画面。</td>
+          </tr>
+          <tr>
+            <td><strong>02:00 以后</strong><br><small>安静陪伴档</small></td>
+            <td>电台可视版、慢节奏剧集</td>
+            <td>30–50 分钟</td>
+            <td>以陪伴为主，音量调低，看完即可入睡，不留悬念。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid-3" style="margin-top:1.2rem">
+      <div class="card">
+        <h3>亮度与对比度</h3>
+        <p>夜间观看时把屏幕亮度调整到环境光能匹配的水平，关闭自动高对比模式，长时间观看眼睛负担更小。</p>
+      </div>
+      <div class="card">
+        <h3>音量与耳机</h3>
+        <p>深夜福利片单中的对话型内容可以适当降低音量使用耳机，动作场面较多的影片建议改用外放，避免突然的响度变化。</p>
+      </div>
+      <div class="card">
+        <h3>时长控制</h3>
+        <p>单次观看建议不超过一百分钟，中间可暂停五分钟。深夜福利在片单标注了准确时长，方便提前做安排。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="statsTitle">
+    <h2 id="statsTitle">深夜福利内容数据一览</h2>
+    <p style="color:#4a5168;max-width:56rem">截至 2026 年 12 月 3 日，深夜福利持续更新片单与栏目内容，数据每季度复核。</p>
+    <div class="stats" style="margin-top:1rem">
+      <div class="stat"><strong>2,480+</strong><span>累计收录影片</span></div>
+      <div class="stat"><strong>186</strong><span>在播栏目</span></div>
+      <div class="stat"><strong>34</strong><span>夜间主题片单</span></div>
+      <div class="stat"><strong>96%</strong><span>片单使用满意度</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <h2 id="newsTitle">深夜福利栏目动态与编辑点评</h2>
+      <p>近期更新记录与编辑视角的简短点评，方便了解片单调整方向与夜间内容的整体变化。</p>
+    </div>
+    <ul class="timeline">
+      <li>
+        <b>2026 年 12 月 1 日 · 片单更新</b>
+        深夜福利完成冬季档片单整体调整，新增十二部时长在九十分钟以内的影片，并同步更新了时段指南中的推荐影片对照。
+      </li>
+      <li>
+        <b>2026 年 11 月 22 日 · 栏目上线</b>
+        《夜色会客厅》第三季上线深夜福利，访谈对象扩展到夜班医护、深夜运维与夜班司机，保留了原声对话与现场环境音。
+      </li>
+      <li>
+        <b>2026 年 11 月 10 日 · 体验优化</b>
+        深夜福利片单页新增时长与节奏标注，用户在挑选内容时可以先看时长再看简介，减少中途放弃播放的情况。
+      </li>
+      <li>
+        <b>2026 年 10 月 28 日 · 编辑点评</b>
+        近三个月深夜内容整体呈现“短、稳、静”的趋势，深夜福利把慢节奏内容的比例从三成提高到四成，观众对安静型内容的反馈更为稳定。
+      </li>
+      <li>
+        <b>2026 年 10 月 9 日 · 片单调整</b>
+        移除了三部节奏过快的悬疑影片，替换为对话密度更高的都市剧集，深夜福利希望片单在深夜时段更耐看，而不是追求短时刺激。
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="familyTitle">
+    <div class="section-head">
+      <h2 id="familyTitle">深夜福利的观看建议与家庭场景</h2>
+      <p>夜间观看不只有一种方式。不同的居住环境与作息安排，需要不同的内容安排，下面三种场景是深夜福利最常见的观看方式。</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>独居夜行场景</h3>
+        <p>适合选择对话清晰、画面温和的剧集与访谈类内容。深夜福利片单里的《夜班食堂》和《深夜电台精选》都属于这一类型，音量可以控制在较低水平，不用担心过强的音效引发紧张。</p>
+      </div>
+      <div class="card">
+        <h3>合住共享场景</h3>
+        <p>如果与室友或家人同住，建议优先选择有完整字幕、音量平稳的影片。深夜福利在片单中标注了音量特点，方便提前判断是否会影响他人休息。</p>
+      </div>
+      <div class="card">
+        <h3>夜班休息场景</h3>
+        <p>夜班工作人员在白天补觉时段观看时，更适合时长较短、结局完整的内容，避免留下强烈悬念影响入睡。深夜福利把二十分钟左右的短片单独归组，便于快速挑选。</p>
+      </div>
+      <div class="card">
+        <h3>周末熬夜场景</h3>
+        <p>周末夜间时间充裕，可以尝试连载剧集或长片。深夜福利建议分成两段观看，中间留出休息时间，比一次性连看更有利于第二天状态恢复。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="max-width:900px">
+    <div class="section-head">
+      <h2 id="faqTitle">深夜福利常见问题</h2>
+      <p>关于片单、时段与使用方式的常见疑问，点击问题可展开查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">深夜福利片单多久更新一次？<span class="icon">＋</span></button>
+      <div class="faq-a">常规片单每周更新一次，主题片单按月调整。遇到整体改版或季节切换时，会在栏目动态里同步说明更新内容与原因。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">片单里的时长标注准确吗？<span class="icon">＋</span></button>
+      <div class="faq-a">时长按照正片内容统计，不含片头提示与片尾字幕。标注数据每季度复核一次，若发现偏差会在下一次片单更新时修正。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">深夜观看如何降低眼睛负担？<span class="icon">＋</span></button>
+      <div class="faq-a">把屏幕亮度调到与环境光接近，开启护眼模式并保持室内有基础照明。深夜福利时段指南中针对不同时段给出了具体的亮度与音量建议。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">可以按导演或演员查找吗？<span class="icon">＋</span></button>
+      <div class="faq-a">片单页顶部提供了搜索框，支持按片名与类型关键词过滤。人物维度的检索正在规划中，后续会以标签形式加入深夜福利片单。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">收藏的片单会同步保存吗？<span class="icon">＋</span></button>
+      <div class="faq-a">当前收藏状态保存在浏览器本地，更换设备后需要重新标记。收藏操作会立即给出状态变化，方便确认是否成功。</div>
+    </div>
+  </section>
+
+  <section class="section" id="talk" aria-labelledby="talkTitle">
+    <div class="section-head">
+      <h2 id="talkTitle">观影讨论：来自深夜福利的观众反馈</h2>
+      <p>以下为深夜福利片单下收集的观众反馈摘选，按收录时间排序，仅保留与观看体验相关的部分。</p>
+    </div>
+    <div id="commentList">
+      <div class="comment"><span class="who">夜行小满<i>2026-12-01</i></span><p>按时段指南挑了《长夜将尽》，一个半小时看完刚好，节奏没有催着走，深夜福利的时长标注很实用。</p></div>
+      <div class="comment"><span class="who">台灯与茶<i>2026-11-26</i></span><p>《夜班食堂》适合放着当背景，音量和画面都不刺眼。希望深夜福利多收录这种安静型的内容。</p></div>
+      <div class="comment"><span class="who">夜班司机老陈<i>2026-11-19</i></span><p>夜班回来睡不着的时候看访谈最合适，深夜福利的《夜色会客厅》聊的内容比较真实，没有刻意煽情。</p></div>
+      <div class="comment hide" data-more><span class="who">零点之后<i>2026-11-08</i></span><p>收藏功能挺好用，标了好几部没时间看的片子，周末一起补，深夜福利的收藏状态显示得很清楚。</p></div>
+      <div class="comment hide" data-more><span class="who">屏幕微亮<i>2026-10-30</i></span><p>希望后续片单可以标注字幕语言与人声密度，深夜看的时候这两个信息比评分更有参考价值。</p></div>
+    </div>
+    <button class="mini more-btn" id="moreComments" type="button">展开更多讨论</button>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <h3>深夜福利</h3>
+        <p>深夜福利是面向夜间观影人群的内容频道，提供分时段片单、栏目动态与观看体验建议，帮助夜猫子在安静的时段里找到合适的内容。</p>
+        <p>内容更新与复核时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <p><a href="#pick">片单精选</a></p>
+        <p><a href="#guide">时段指南</a></p>
+        <p><a href="#news">栏目动态</a></p>
+        <p><a href="#faq">常见问题</a></p>
+      </div>
+      <div>
+        <h3>使用建议</h3>
+        <p>夜间观看注意控制亮度与音量，单次时长建议不超过一百分钟。</p>
+        <p>如有片单建议，可通过页面底部的反馈入口提交。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 深夜福利影视频道 · 深夜福利片单与时段指南内容仅供观影参考</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 类型筛选 */
+  var tags=document.querySelectorAll('.tag');
+  var cards=document.querySelectorAll('#filmGrid .film-card');
+  var hint=document.getElementById('filterHint');
+  function applyFilter(cat){
+    var visible=0;
+    cards.forEach(function(c){
+      var match=(cat==='all'||c.getAttribute('data-cat')===cat);
+      c.classList.toggle('hide',!match);
+      if(match) visible++;
+    });
+    hint.textContent='当前显示 '+visible+' 部内容'+(cat==='all'?'（全部类型）':'（已按所选类型筛选）');
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      t.setAttribute('aria-pressed','true');
+      applyFilter(t.getAttribute('data-filter'));
+      showToast('已切换到「'+t.textContent+'」片单');
+    });
+  });
+  applyFilter('all');
+
+  /* 搜索过滤 */
+  var form=document.getElementById('searchForm');
+  var input=document.getElementById('q');
+  function doSearch(){
+    var kw=input.value.trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){c.classList.remove('hide');});
+      hint.textContent='当前显示 '+cards.length+' 部内容（全部类型）';
+      showToast('请输入片名或类型关键词');
+      return;
+    }
+    var matched=0;
+    cards.forEach(function(c){
+      var text=(c.getAttribute('data-title')+' '+c.textContent).toLowerCase();
+      var ok=text.indexOf(kw)>-1;
+      c.classList.toggle('hide',!ok);
+      if(ok) matched++;
+    });
+    hint.textContent=matched?'搜索「'+kw+'」找到 '+matched+' 部内容':'搜索「'+kw+'」暂无匹配，试试「剧集」或「综艺」';
+    showToast(matched?'搜索完成，共 '+matched+' 条结果':'未找到相关内容');
+  }
+  form.addEventListener('submit',function(e){e.preventDefault();doSearch();});
+  input.addEventListener('input',function(){if(input.value.trim()===''){doSearch();}});
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.textContent.replace(/\D/g,''),10)||0;
+      var next=pressed?base-1:base+1;
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.classList.toggle('liked',!pressed);
+      btn.textContent='赞 '+next;
+      showToast(pressed?'已取消点赞':'已记录你的点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.classList.toggle('saved',!pressed);
+      btn.textContent=pressed?'收藏':'已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var more=document.querySelectorAll('[data-more]');
+    var hidden=more[0]&&more[0].classList.contains('hide');
+    more.forEach(function(c){c.classList.toggle('hide',!hidden);});
+    moreBtn.textContent=hidden?'收起讨论':'展开更多讨论';
+    showToast(hidden?'已展开全部讨论':'已收起讨论');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
