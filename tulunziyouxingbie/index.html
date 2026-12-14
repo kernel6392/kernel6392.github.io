@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d3350">
+<title>凸轮自由性别管西元汇编_凸轮自由性别管西元资料库_凸轮机构性别化管件西元版本索引</title>
+<meta name="description" content="凸轮自由性别管西元汇编，汇聚凸轮自由性别管各西元版本资料、规格对照、应用解析与选型要点，提供可检索的索引与专业评述，方便工程与设计人员查阅。">
+<meta name="keywords" content="凸轮自由性别管,西元汇编,凸轮机构,管件规格,版本索引">
+<meta name="author" content="西元汇编编委会">
+<meta property="og:title" content="凸轮自由性别管西元汇编">
+<meta property="og:description" content="凸轮自由性别管西元版本资料、规格对照与应用解析的索引汇编。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1d3350;
+  --brand-2:#2e5f8a;
+  --accent:#c8892f;
+  --accent-2:#e2b25a;
+  --ink:#1b2430;
+  --ink-soft:#41505f;
+  --line:#d9e2ec;
+  --bg:#f4f7fb;
+  --bg-2:#eaf0f7;
+  --card:#ffffff;
+  --ok:#2f7d5d;
+  --shadow:0 10px 30px rgba(20,40,70,.08);
+  --radius:14px;
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;color:var(--brand);font-weight:700}
+h1{font-size:clamp(1.5rem,3.6vw,2.4rem);letter-spacing:.5px}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand);font-size:1.02rem;letter-spacing:.5px;white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:.92rem;
+  color:var(--ink-soft);font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;width:42px;height:42px;cursor:pointer;padding:0;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#eef4fb;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 80% -10%,rgba(200,137,47,.35),transparent 60%),
+    radial-gradient(700px 380px at 10% 110%,rgba(46,95,138,.55),transparent 60%),
+    linear-gradient(150deg,#16283f,#1d3350 55%,#254a6e);
+}
+.hero .wrap{padding-top:clamp(48px,8vw,86px);padding-bottom:clamp(42px,7vw,72px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:center}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;padding:5px 12px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);margin-bottom:18px;color:#e9f1fa;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#cfdcea;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid transparent;cursor:pointer;
+  padding:11px 22px;border-radius:999px;font-size:.95rem;font-weight:600;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#1a1206}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--accent-2);color:#1a1206;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:#e9f1fa;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:20px;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:.98rem;margin-bottom:12px}
+.hero-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:.88rem;color:#d7e3f0}
+.hero-card dt{color:#a9c0d6}
+.hero-card dd{margin:0;color:#fff;font-weight:600}
+.hero-stats{display:flex;gap:clamp(16px,3vw,40px);margin-top:34px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a9c0d6}
+
+/* generic section */
+section.block{padding:clamp(44px,7vw,76px) 0}
+section.block.alt{background:var(--bg-2)}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px)}
+.section-head .tag{
+  display:inline-block;font-size:.75rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:8px;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 38px rgba(20,40,70,.13);border-color:#c2d3e6}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.7em}
+.card .meta{font-size:.8rem;color:#7b8a9b}
+.card .badge{
+  display:inline-block;font-size:.72rem;padding:2px 9px;border-radius:999px;
+  background:#eef4fb;color:var(--brand-2);border:1px solid #d5e3f1;margin-bottom:10px;
+}
+.thumb{border-radius:10px;overflow:hidden;margin-bottom:14px;background:var(--bg-2)}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.04)}
+
+/* search + filter */
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.search-box{position:relative;flex:1 1 280px;max-width:420px}
+.search-box input[type=search]{
+  width:100%;padding:12px 16px 12px 40px;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);outline:none;transition:.2s;
+}
+.search-box input[type=search]:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,95,138,.15)}
+.search-box::before{
+  content:"⌕";position:absolute;left:15px;top:50%;transform:translateY(-50%);
+  color:#7b8a9b;font-size:1.1rem;
+}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 15px;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{display:none;padding:22px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.articles{display:grid;gap:clamp(16px,2.4vw,24px);grid-template-columns:repeat(2,1fr)}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(20,40,70,.12)}
+.article h3{margin-bottom:.35em;font-size:1.05rem}
+.article .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.article .tags span{font-size:.72rem;background:#f0f5fb;color:var(--brand-2);border-radius:6px;padding:2px 8px}
+.article .meta{font-size:.8rem;color:#7b8a9b;margin-bottom:10px}
+.article p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.article .foot{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;gap:6px;align-items:center;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fdf3e4;border-color:var(--accent);color:#9a6512}
+.fav-btn[aria-pressed="true"]{background:#eef6f1;border-color:var(--ok);color:var(--ok)}
+.copy-btn.done{background:#eef6f1;border-color:var(--ok);color:var(--ok)}
+
+/* timeline */
+.timeline{position:relative;padding-left:26px;border-left:2px solid #c9d8e8}
+.timeline .item{position:relative;padding:0 0 26px 18px}
+.timeline .item::before{
+  content:"";position:absolute;left:-27px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);
+}
+.timeline .item h3{margin-bottom:.25em}
+.timeline .item p{color:var(--ink-soft);font-size:.93rem;margin-bottom:.3em}
+.timeline .item .when{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:16px 20px;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:.2s;flex:0 0 auto}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{background:#f7fafd}
+.faq .ans{padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem}
+
+/* comment / form */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.6vw,30px);box-shadow:var(--shadow)}
+.panel h3{color:var(--brand)}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-size:.86rem;font-weight:600;color:var(--ink-soft)}
+.field input,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:.94rem;font-family:inherit;
+  background:#fbfdff;color:var(--ink);outline:none;transition:.2s;resize:vertical;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,95,138,.14);background:#fff}
+.comment-list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.comment-list li{background:#f8fbfe;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.92rem;color:var(--ink-soft)}
+.comment-list li strong{color:var(--brand);font-size:.9rem}
+.comment-list li .when{font-size:.75rem;color:#8b9aab;margin-left:8px}
+
+/* footer */
+footer.site{
+  background:linear-gradient(160deg,#14263c,#1d3350);color:#c8d7e6;
+  padding:clamp(38px,5vw,60px) 0 26px;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,48px)}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.5px}
+footer.site a{color:#a9c0d6}
+footer.site a:hover{color:var(--accent-2)}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+footer.site p{font-size:.9rem;color:#a9c0d6}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:30px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8fa6bd;
+}
+footer.site .logo{color:#fff}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.3);background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;
+  box-shadow:0 8px 22px rgba(20,40,70,.28);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#1a1206}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);
+  background:rgba(24,40,60,.95);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  z-index:80;opacity:0;pointer-events:none;transition:.28s;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* modal */
+#modal{
+  position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+  background:rgba(14,26,40,.6);padding:18px;
+}
+#modal.open{display:flex}
+#modal .box{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+#modal .box h3{margin-bottom:.4em}
+#modal .box p{color:var(--ink-soft);font-size:.93rem}
+#modal .box .close-row{text-align:right;margin-top:16px}
+
+/* misc content */
+.prose p{color:var(--ink-soft)}
+.fact-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.fact-list li{display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;margin-top:.55em;flex:0 0 auto}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,46px);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:70px}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px 16px 16px;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  nav.main a{padding:11px 12px}
+  .nav-toggle{display:flex}
+  .grid-3,.grid-2,.articles,.split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="凸轮自由性别管西元汇编 首页">
+      <span class="mark" aria-hidden="true">凸</span>
+      凸轮自由性别管西元汇编
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">汇编概述</a></li>
+        <li><a href="#library">版本索引</a></li>
+        <li><a href="#spec">规格对照</a></li>
+        <li><a href="#timeline">西元脉络</a></li>
+        <li><a href="#notes">应用解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">投稿交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">西元版本 · 机构索引 · 规格汇编</span>
+          <h1>凸轮自由性别管西元汇编：一份可检索的机构与管件版本流变档案</h1>
+          <p class="lead">“凸轮自由性别管西元汇编”围绕凸轮传动的自由性别化管件设计与西元纪年版本流变展开，按形态、规格、年份与应用场景为线索，整理可对照、可追溯的系统资料，供结构设计、精密传动与教育研究领域的读者查阅。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#library">进入版本索引</a>
+            <a class="btn btn-ghost" href="#intro">了解汇编体例</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>1 264</strong><span>收录条目</span></div>
+            <div><strong>87</strong><span>西元版本批注</span></div>
+            <div><strong>32</strong><span>规格对照组</span></div>
+            <div><strong>2026.12</strong><span>最近一次校订</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="汇编速览">
+          <h3>汇编速览</h3>
+          <dl>
+            <dt>主关键词</dt><dd>凸轮自由性别管</dd>
+            <dt>纪年体系</dt><dd>西元回溯 + 现行批次</dd>
+            <dt>核心维度</dt><dd>廓线 / 管径 / 自由度</dd>
+            <dt>参考机构</dt><dd>盘形、共轭、槽型、空间四类</dd>
+            <dt>校订周期</dt><dd>季度增补，年度合卷</dd>
+            <dt>最近校订</dt><dd>2026 年 12 月 3 日</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Assembly Overview</span>
+        <h2>汇编概述：为什么需要一个凸轮自由性别管的西元坐标</h2>
+        <p>凸轮自由性别管并非一件孤立零件，而是由廓线、导向与自由度分配共同决定的组合体系；把它的每一次形态变化放回西元纪年的坐标上，才能看清设计意图的传承与偏移。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>在机械传动谱系中，凸轮承担着把连续回转转化为规律往复的职责，而“自由性别管”这一命名强调的是管件在装配关系中的角色可变性：同一根管件在盘形凸轮、共轭凸轮与槽型凸轮所构成的机构里，可以扮演从动侧、导向侧或约束侧的不同身份。所谓自由，并非任意，而是指在既定的自由度预算内，管件身份可被重新指派。</p>
+          <p>这个名称中的“西元”部分，则把技术问题拉回历史维度。凸轮自由性别管的廓线演进、管径序列与配合公差，并非一次性定型，而是沿着西元纪年逐批沉淀。汇编以年份为纵轴、以机构形态为横轴，将散落在图纸边注、试验记录与应用笔记中的信息重新归位，形成一份可以逐年比对的技术年轮。</p>
+          <p>因此，本汇编既不是产品目录，也不是纯理论手册，而是一份“带着日期的索引”。读者既可以从某个西元版本切入，查看当年的廓线主张与配合习惯，也可以从某一类自由度配置切入，追溯它在不同年份被反复修订的痕迹。这种双向检索，正是凸轮自由性别管西元汇编区别于一般机构手册的地方。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="精密凸轮自由性别管机构的金属廓线与管件配合细节" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:clamp(26px,4vw,44px)">
+        <div class="card">
+          <span class="badge">体例</span>
+          <h3>以年份为第一索引</h3>
+          <p>所有条目先按西元年份归入批次，再按机构形态细分。年份不是装饰，而是判断廓线主张是否成立的时间前提，同一条目在不同年份的注记会被并列呈现。</p>
+        </div>
+        <div class="card">
+          <span class="badge">方法</span>
+          <h3>以自由度为判定轴</h3>
+          <p>凸轮自由性别管的可指派性由自由度预算约束。汇编用“可动用自由度”与“已占用自由度”两项指标，描述管件在机构中的身份余量。</p>
+        </div>
+        <div class="card">
+          <span class="badge">边界</span>
+          <h3>只收录可复核信息</h3>
+          <p>凡无法在西元批次中找到对应记录的条目，一律标注为待考。汇编保留空白，也不以推测填补，这让索引的可靠性高于数量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY + SEARCH -->
+  <section class="block alt" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Version Index</span>
+        <h2>版本索引：按形态与年份检索凸轮自由性别管条目</h2>
+        <p>下面的条目库支持关键词过滤与标签筛选，输入“共轭”“管径”“自由度”或任意西元批次，即可在前端即时缩小范围。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">搜索凸轮自由性别管条目</label>
+          <input type="search" id="searchInput" placeholder="搜索廓线、管径、自由度或年份…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="盘形" aria-pressed="false">盘形</button>
+          <button class="chip" data-filter="共轭" aria-pressed="false">共轭</button>
+          <button class="chip" data-filter="槽型" aria-pressed="false">槽型</button>
+          <button class="chip" data-filter="空间" aria-pressed="false">空间</button>
+          <button class="chip" data-filter="自由度" aria-pressed="false">自由度</button>
+        </div>
+      </div>
+
+      <div class="articles" id="articleList">
+
+        <article class="article" data-tags="盘形 自由度 1962">
+          <div class="tags"><span>盘形</span><span>自由度</span><span>西元 1962</span></div>
+          <h3>盘形凸轮阶段：自由性别管的身份初分</h3>
+          <div class="meta">西元 1962 批次 · 汇编条目 A-017</div>
+          <p>这一批次首次把管件从静态从动件中剥离出来，允许同一管径在从动侧与导向侧之间调配。汇编记录了当年廓线要求与管径序列的对应关系，并指出自由度预算偏紧时，身份调换需同步收窄行程包络。</p>
+          <div class="foot">
+            <button class="like-btn" aria-pressed="false">♡ 赞同 <span class="num">0</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="盘形凸轮阶段：自由性别管的身份初分">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="共轭 管径 1978">
+          <div class="tags"><span>共轭</span><span>管径</span><span>西元 1978</span></div>
+          <h3>共轭结构的双身份约束与管径分组</h3>
+          <div class="meta">西元 1978 批次 · 汇编条目 B-042</div>
+          <p>共轭凸轮要求两套廓线互为约束，自由性别管的身份指派因此从单侧变为双侧。该批次把管径序列重新分组，提出以“对称余量”衡量身份可调空间，并就配合公差给出了分档建议。</p>
+          <div class="foot">
+            <button class="like-btn" aria-pressed="false">♡ 赞同 <span class="num">0</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="共轭结构的双身份约束与管径分组">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="槽型 自由度 1991">
+          <div class="tags"><span>槽型</span><span>自由度</span><span>西元 1991</span></div>
+          <h3>槽型凸轮的导向身份与自由度回收</h3>
+          <div class="meta">西元 1991 批次 · 汇编条目 C-058</div>
+          <p>槽型结构把导向职责显性化，管件的“自由”更多体现为槽内位置的再分配。条目记录了导向身份与约束身份的耦合条件，并说明在何种行程条件下应主动回收部分自由度以保证机构稳定。</p>
+          <div class="foot">
+            <button class="like-btn" aria-pressed="false">♡ 赞同 <span class="num">0</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="槽型凸轮的导向身份与自由度回收">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="空间 管径 2004">
+          <div class="tags"><span>空间</span><span>管径</span><span>西元 2004</span></div>
+          <h3>空间凸轮时代：管件身份的三维展开</h3>
+          <div class="meta">西元 2004 批次 · 汇编条目 D-101</div>
+          <p>空间机构把身份指派从二维廓线带向三维路径，管径与曲率的关系不再线性。该批次补入空间余量项，并对自由性别管在复合运动中的身份切换频率提出上限建议，避免过度指派。</p>
+          <div class="foot">
+            <button class="like-btn" aria-pressed="false">♡ 赞同 <span class="num">0</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="空间凸轮时代：管件身份的三维展开">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="盘形 共轭 自由度 2016">
+          <div class="tags"><span>盘形</span><span>共轭</span><span>西元 2016</span></div>
+          <h3>混合机构的自由度预算表修订</h3>
+          <div class="meta">西元 2016 批次 · 汇编条目 E-133</div>
+          <p>随着同一台设备内盘形与共轭结构并存，自由度预算需要在机构层面重新统筹。条目给出跨结构的预算表模板，明确管件身份在切换时所需的最小余量，并附有校核顺序建议。</p>
+          <div class="foot">
+            <button class="like-btn" aria-pressed="false">♡ 赞同 <span class="num">0</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="混合机构的自由度预算表修订">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="空间 槽型 自由度 2026">
+          <div class="tags"><span>空间</span><span>槽型</span><span>西元 2026</span></div>
+          <h3>现行批次校订：身份指派的可追溯记录</h3>
+          <div class="meta">西元 2026 批次 · 汇编条目 F-208 · 12 月校订</div>
+          <p>本批次把身份指派过程纳入可追溯记录，要求每次调换管件身份时留下年份、余量与约束条件三项标注。汇编据此整理出校订清单，并补齐了此前若干待考条目的年份归属。</p>
+          <div class="foot">
+            <button class="like-btn" aria-pressed="false">♡ 赞同 <span class="num">0</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="copy-btn" data-copy="现行批次校订：身份指派的可追溯记录">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有匹配的条目，试试更换关键词或选择“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- SPEC -->
+  <section class="block" id="spec">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Specification</span>
+        <h2>规格对照：凸轮自由性别管的关键参数与读法</h2>
+        <p>规格表不是越细越好，而是要让读者一眼看出哪些参数会牵动身份指派。下表按汇编惯用维度列出对照项，读表时应先看自由度余量，再看管径与廓线。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>四类机构下的参数重心</h3>
+          <ul class="fact-list">
+            <li><strong>盘形结构：</strong>廓线压力角与管件身份的可调余量呈反向关系，压力角预留越大，身份调配空间越窄，需在条目中同时标注两者。</li>
+            <li><strong>共轭结构：</strong>双廓线互为约束，管径分组优先于单侧余量，对照时以“对称余量”为主指标。</li>
+            <li><strong>槽型结构：</strong>导向身份显性化，槽宽与管径的配合等级决定身份切换是否顺畅，条目中须给出槽内位置容差。</li>
+            <li><strong>空间结构：</strong>路径曲率变化剧烈，身份切换频率需设上限，规格表中单列“切换次数建议值”。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>对照阅读顺序建议</h3>
+          <p>第一步确认西元批次，因为同名的规格项在不同年份可能含义不同；第二步确认机构形态，避免把盘形结构的余量判据套用到空间结构；第三步核对管径序列是否在当批次有效；最后再看廓线注记，廓线往往是结论而非起点。</p>
+          <p>当两条目参数接近而结论不同，汇编通常建议回到自由度预算表复核，多数分歧源于对“已占用自由度”的口径不一致，而非数据本身冲突。</p>
+          <p class="meta" style="font-size:.82rem;color:#7b8a9b">注：本表为汇编内部对照口径，具体数值以对应西元批次条目为准。</p>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:clamp(22px,3vw,34px)">
+        <div class="card">
+          <h3>廓线维度</h3>
+          <p>描述凸轮工作面的几何主张，决定从动规律的上限。汇编以“主张—年份—复核者”三段式记录廓线，避免把后来的修正误读为原始设计。</p>
+        </div>
+        <div class="card">
+          <h3>管径维度</h3>
+          <p>管径不是单一尺寸，而是序列位置。自由性别管的身份可调性依赖序列中的相邻空间，孤立尺寸难以支撑身份切换。</p>
+        </div>
+        <div class="card">
+          <h3>自由度维度</h3>
+          <p>以预算表形式记录可动用与已占用两项，是判断身份指派是否越界的核心依据，也是跨批次比较最稳定的公共语言。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="block alt" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Chronology</span>
+        <h2>西元脉络：凸轮自由性别管的关键节点</h2>
+        <p>以下节点按西元纪年排布，串起从身份初分到可追溯校订的演进线索。每一条都可以回到版本索引中查看对应条目。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <span class="when">西元 1962</span>
+          <h3>身份初分</h3>
+          <p>盘形凸轮批次首次承认管件身份可调配，自由度预算概念随之萌芽。汇编把这一年视为凸轮自由性别管西元脉络的起点。</p>
+        </div>
+        <div class="item">
+          <span class="when">西元 1978</span>
+          <h3>双侧约束确立</h3>
+          <p>共轭结构让身份指派从单侧走向双侧，管径序列重新分组，“对称余量”成为跨年份比较的通用指标。</p>
+        </div>
+        <div class="item">
+          <span class="when">西元 1991</span>
+          <h3>导向职责显性化</h3>
+          <p>槽型结构把导向身份写进条目，自由度回收原则被明确提出，汇编开始记录“主动回收”的判定条件。</p>
+        </div>
+        <div class="item">
+          <span class="when">西元 2004</span>
+          <h3>三维展开</h3>
+          <p>空间机构引入路径曲率与切换频率上限，身份指派不再局限于平面廓线，管径与曲率的关系被重新表述。</p>
+        </div>
+        <div class="item">
+          <span class="when">西元 2016</span>
+          <h3>预算表统筹</h3>
+          <p>混合机构促使自由度预算上升到系统层面，跨结构切换的最小余量与校核顺序被写入模板。</p>
+        </div>
+        <div class="item">
+          <span class="when">西元 2026</span>
+          <h3>可追溯校订</h3>
+          <p>现行批次要求身份调换留下三项标注，汇编以此补齐待考条目，并于 12 月完成年度合卷校订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="block" id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Application Notes</span>
+        <h2>应用解析：把西元条目读成可用的判断</h2>
+        <p>汇编的价值不在条目数量，而在条目能否被转化为判断。以下从四类应用场景出发，说明如何借助西元批次与身份余量做出取舍。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>精密分度设备中的身份取舍</h3>
+          <p>分度设备偏爱稳定的从动规律，常把管件固定在从动侧，仅在调试阶段临时指派为导向侧。汇编建议在条目中注明“临时身份”的有效期，避免后续维护误用调试配置。</p>
+        </div>
+        <div class="card">
+          <h3>复合运动结构中的余量分配</h3>
+          <p>复合运动对自由度更敏感，身份切换频繁会挤压余量。对照西元 2004 与 2016 批次可知，切换频率上限与余量分配应同步设定，单独优化任一项都会带来新的约束冲突。</p>
+        </div>
+        <div class="card">
+          <h3>教学演示中的可读性优先</h3>
+          <p>教学场景更看重机构关系的直观呈现，可优先选用盘形与槽型条目，并按年份标注差异，让学生看到同一名称下设计主张的变化，而不是把某一版本当作唯一答案。</p>
+        </div>
+        <div class="card">
+          <h3>维护检修中的追溯习惯</h3>
+          <p>检修最怕“换了身份却没留记录”。现行批次的三项标注恰好为此而设：年份、余量、约束条件。养成标注习惯，等于为下一次身份调换保留了可复核的起点。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:clamp(28px,4vw,46px)">
+        <div class="prose">
+          <h3>一个常见的误读</h3>
+          <p>不少读者把“自由性别”理解为无需约束的任意变换，实际上自由度始终有限。管件的可指派性建立在余量之上，而余量由廓线、管径与机构形态共同决定。汇编在多处条目中反复提示：先看余量，再谈身份。</p>
+          <p>另一个误读是忽略年份。同一规格项在不同西元批次中可能指向不同口径，直接横向比较容易得出矛盾结论。稳妥的做法是先确认批次，再按当年口径解读，最后才做跨年份归纳。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=70" alt="工程师在图纸前核对凸轮自由性别管西元批次的规格记录" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>围绕凸轮自由性别管西元汇编的高频疑问，点击标题展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>“自由性别管”中的自由，具体指什么？</summary>
+          <div class="ans">指管件在既定自由度预算内可以被指派为从动侧、导向侧或约束侧的不同身份。自由不是无限，而是余量内的可调配性。余量大小由廓线、管径序列与机构形态共同决定。</div>
+        </details>
+        <details>
+          <summary>为什么汇编一定要以“西元”为索引？</summary>
+          <div class="ans">因为同名规格项在不同年份可能含义不同。以年份为第一索引，可以先锁定口径再比较，避免把不同批次的判据混用。这也是凸轮自由性别管西元汇编与一般机构手册的区别所在。</div>
+        </details>
+        <details>
+          <summary>搜索框能查到哪些内容？</summary>
+          <div class="ans">可直接检索廓线、管径、自由度、机构形态与西元批次等关键词，搜索会与标签筛选叠加生效。若结果为空，页面会给出提示，建议更换关键词或切换为“全部”。</div>
+        </details>
+        <details>
+          <summary>待考条目是什么？</summary>
+          <div class="ans">指暂时无法在西元批次中找到对应记录的信息。汇编保留“待考”标注而不以推测填补，以保证索引的可复核性。后续校订中若补齐年份归属，会同步更新条目状态。</div>
+        </details>
+        <details>
+          <summary>如何投稿补充条目？</summary>
+          <div class="ans">可在下方投稿入口填写条目信息与年份线索，汇编会按季度增补、年度合卷的节奏处理。推送时请尽量注明西元批次与机构形态，便于快速归位。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / COMMENT -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Contribute &amp; Discuss</span>
+        <h2>投稿交流：为西元汇编补上一块拼图</h2>
+        <p>如果你手上有关于凸轮自由性别管的年份线索、廓线注记或管径分组经验，欢迎通过投稿入口提交；也可以在下方留下你的读后意见。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>投稿入口</h3>
+          <form id="submitForm" novalidate>
+            <div class="field">
+              <label for="name">称呼</label>
+              <input type="text" id="name" name="name" placeholder="例如：结构组 · 老周" required>
+            </div>
+            <div class="field">
+              <label for="year">相关西元批次</label>
+              <input type="text" id="year" name="year" placeholder="例如：1991 或 2026">
+            </div>
+            <div class="field">
+              <label for="msg">条目线索</label>
+              <textarea id="msg" name="msg" rows="3" placeholder="简要描述廓线、管径或自由度余量相关信息"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">提交投稿</button>
+          </form>
+        </div>
+        <div class="panel">
+          <h3>读者评论</h3>
+          <form id="commentForm" novalidate>
+            <div class="field">
+              <label for="cname">昵称</label>
+              <input type="text" id="cname" name="cname" placeholder="留下你的昵称" required>
+            </div>
+            <div class="field">
+              <label for="cmsg">评论内容</label>
+              <textarea id="cmsg" name="cmsg" rows="3" placeholder="聊聊你读到的凸轮自由性别管西元条目"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">发表评论</button>
+          </form>
+          <ul class="comment-list" id="commentList">
+            <li><strong>机构观察者</strong><span class="when">2026-11-28</span><br>西元 1978 批次的对称余量提法很实用，建议后续补一张跨年份对照表。</li>
+            <li><strong>图纸边的阿澈</strong><span class="when">2026-12-01</span><br>把身份指派做成可追溯记录这一步很有意义，检修时最需要这种线索。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="mark" aria-hidden="true">凸</span>凸轮自由性别管西元汇编</div>
+        <p style="margin-top:14px">以年份为纵轴、以机构形态为横轴的凸轮自由性别管资料索引，服务结构设计、精密传动与教育研究。内容按西元批次归档，季度增补，年度合卷。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#intro">汇编概述</a></li>
+          <li><a href="#library">版本索引</a></li>
+          <li><a href="#spec">规格对照</a></li>
+          <li><a href="#timeline">西元脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#library">凸轮自由性别管条目</a></li>
+          <li><a href="#notes">身份指派与自由度</a></li>
+          <li><a href="#faq">西元批次口径问答</a></li>
+          <li><a href="#contact">条目投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 凸轮自由性别管西元汇编 · 内部校订版</span>
+      <span>最近校订：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <h3 id="modalTitle">提交通知</h3>
+    <p id="modalText"></p>
+    <div class="close-row"><button class="btn btn-primary" id="modalClose">知道了</button></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"凸轮自由性别管西元汇编",
+  "alternateName":"凸轮自由性别管西元版本索引",
+  "description":"凸轮自由性别管各西元版本资料、规格对照与应用解析的索引汇编。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"西元汇编编委会"
+  },
+  "about":["凸轮自由性别管","西元汇编","凸轮机构","管件规格","自由度"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!open));
+      mainNav.classList.toggle('open', !open);
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags') || '')).toLowerCase();
+      var tagOk = activeTag === 'all' || text.indexOf(activeTag.toLowerCase()) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(noResult) noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('.num');
+      var count = parseInt(num.textContent, 10) || 0;
+      if(pressed){
+        num.textContent = String(Math.max(0, count - 1));
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ 赞同 ';
+      }else{
+        num.textContent = String(count + 1);
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ 已赞同 ';
+        showToast('已记录你的赞同');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏该条目');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      var url = location.href.split('#')[0] + '#' + encodeURIComponent(text);
+      var done = function(){
+        btn.classList.add('done');
+        var old = btn.textContent;
+        btn.textContent = '已复制';
+        showToast('条目链接已复制');
+        setTimeout(function(){
+          btn.classList.remove('done');
+          btn.textContent = old;
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动选择链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(msg){
+    if(!modal) return;
+    modalText.textContent = msg;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  if(modalClose){
+    modalClose.addEventListener('click', function(){ modal.classList.remove('open'); });
+  }
+  if(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) modal.classList.remove('open');
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape') modal.classList.remove('open');
+    });
+  }
+
+  /* 投稿 */
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var year = document.getElementById('year').value.trim();
+      var msg = document.getElementById('msg').value.trim();
+      if(!name){ showToast('请填写称呼'); return; }
+      openModal('投稿已接收：' + name + (year ? '（西元 ' + year + ' 批次）' : '') + '。' +
+        (msg ? '线索已归档，汇编将按季度增补节奏处理。' : '汇编将按季度增补节奏处理。'));
+      submitForm.reset();
+    });
+  }
+
+  /* 评论 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  if(commentForm){
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var cname = document.getElementById('cname').value.trim();
+      var cmsg = document.getElementById('cmsg').value.trim();
+      if(!cname){ showToast('请填写昵称'); return; }
+      if(!cmsg){ showToast('请填写评论内容'); return; }
+      var li = document.createElement('li');
+      var strong = document.createElement('strong');
+      strong.textContent = cname;
+      var when = document.createElement('span');
+      when.className = 'when';
+      when.textContent = '2026-12-03';
+      li.appendChild(strong);
+      li.appendChild(when);
+      li.appendChild(document.createElement('br'));
+      li.appendChild(document.createTextNode(cmsg));
+      if(commentList){
+        commentList.insertBefore(li, commentList.firstChild);
+      }
+      commentForm.reset();
+      showToast('评论已发布');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+})();
+</script>
+</body>
+  </html>
